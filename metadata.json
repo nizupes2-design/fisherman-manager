@@ -1,0 +1,6 @@
+{
+  "name": "FISHERMAN - Manager Dashboard",
+  "description": "തത്സമയ മത്സ്യ വിതരണവും ക്ലോസിങ് ബാലൻസും നിയന്ത്രിക്കാനുള്ള FISHERMAN മാനേജർ ഡാഷ്ബോർഡ്.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
